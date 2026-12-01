@@ -1,0 +1,3 @@
+let ask=5;
+let mes=ask>40 ?`${ask} is greater`: `${ask} is smaller`;
+console.log(mes);
